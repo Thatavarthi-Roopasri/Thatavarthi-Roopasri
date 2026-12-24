@@ -1,17 +1,22 @@
-# 💫 About Me
+# Hi, I'm Roopasri
 
-Hi, I'm **Roopasri**, a B.Tech CSE student who enjoys turning curiosity into something I can actually build. I like exploring different areas of technology, experimenting with new ideas, and learning through hands-on projects. From web applications to AI/ML, data, and cloud technologies, I'm always interested in understanding how things work and finding better ways to solve real-world problems. I believe every project is another opportunity to learn something new, make mistakes, and build something better than before.
+I'm a computer science student at KL University in Hyderabad, graduating in 2028. I build web apps for people who work together, from developers sharing a coding session to faculty planning a timetable.
 
+**Seeking a Summer 2027 software engineering internship** in Hyderabad, Bengaluru or remotely.
 
+[Portfolio](https://roopasri-portfolio-kvly.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/thatavarthi-roopasri/)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Thatavarthi-Roopasri&theme=react&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Thatavarthi-Roopasri&theme=react&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Thatavarthi-Roopasri&theme=react&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## What I worked on in Codefora
 
----
-[![](https://komarev.com/ghpvc/?username=Thatavarthi-Roopasri&icon=0&color=0)](https://visitcount.itsvg.in)
+[Codefora](https://codefora.online/) is a collaborative coding platform for pair programming, interviews and coding challenges. Two changes I contributed to the team project show how I approach feature development and debugging.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **[Relay workspace and challenge practice](https://github.com/ganeshvanamala/Codefora/pull/4)** — I added a shared workspace for Relay and updated the challenge practice and profile screens.
+- **[Guest sessions and broken links](https://github.com/ganeshvanamala/Codefora/pull/8)** — I kept guest sessions in sync across the interface, added a recovery screen for outdated challenge links and prompted guests to sign in before creating a challenge.
+
+## Other projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Task Management System](https://github.com/Thatavarthi-Roopasri/task-management-system) | Gives each user a private task list with search, filters, deadlines and progress tracking. | React, Express, MongoDB |
+| [Smart Timetable Scheduler](https://github.com/Thatavarthi-Roopasri/Smart_Timetable_Schedular) | Lets faculty manage subjects, classrooms and schedules with live updates. | TypeScript, React, Firebase |
+| [Leaf Disease Identification](https://github.com/Thatavarthi-Roopasri/Leaf-Disease-Identification-Using-Image-Processing-and-CNN) | Classifies leaf photos across 15 categories and flags predictions the model may confuse. | Python, EfficientNetB0, Flask |
